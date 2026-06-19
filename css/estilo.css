@@ -1,0 +1,132 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.cabecalho{
+    background-color: #b00000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.btnAvaliacao{
+    background-color: #ff1e1e;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 140px;
+    height: 30px;
+}
+
+.banner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    background-color: #1c1c1c;
+}
+
+.tituloBanner{
+    color: #ff1e1e;
+    font-size: 40px;
+}
+
+.subTituloBanner{
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.cachorroBanner img{
+    width: 450px;
+}
+
+.bemVindo{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px;
+}
+
+.beneficios{
+    background-color: #222;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tituloBeneficios{
+    color: #ff1e1e;
+    font-size: 36px;
+}
+
+.fundoBeneficios{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.fundoBeneficios img{
+    width: 100px;
+    border-radius: 50%;
+}
+
+.beneficio1,
+.beneficio2,
+.beneficio3{
+    text-align: center;
+    color: #ff1e1e;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+.fundoFormulario{
+    display: flex;
+    gap: 150px;
+}
+
+.avaliacao{
+    display: flex;
+    flex-direction: column;
+}
+
+.avaliacao input{
+    width: 200px;
+    height: 35px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.rodape{
+    background-color: #b00000;
+    text-align: center;
+    padding: 20px;
+}
+.cabecalho img{
+    width: 80px;
+    height: auto;
+}
+.rodape img{
+    width: 80px;
+    height: auto;
+}
